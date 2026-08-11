@@ -20,6 +20,9 @@ const pool = new Pool({
   max: 20, // max connections
   idleTimeoutMillis: 30000,
   connectionTimeoutMillis: 2000,
+  ssl: {
+    rejectUnauthorized: false
+  },
 });
 
 /**
