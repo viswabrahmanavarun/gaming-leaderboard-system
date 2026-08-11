@@ -1,7 +1,4 @@
-require("dotenv").config();   // load env first
-console.log("NR KEY:", process.env.NEW_RELIC_LICENSE_KEY);
-
-require("newrelic");          // then load New Relic
+require("dotenv").config();
 
 const app = require("./app");
 
