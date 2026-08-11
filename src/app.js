@@ -15,10 +15,10 @@ const app = express();
 // Secure HTTP headers
 app.use(helmet());
 
-// Controlled CORS (allow only frontend)
+// Controlled CORS (allow configured frontend or localhost)
 app.use(
   cors({
-    origin: "http://localhost:3000",
+    origin: process.env.FRONTEND_URL || "http://localhost:3000",
     methods: ["GET", "POST"],
     credentials: true,
   })
